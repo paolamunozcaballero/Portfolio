@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Multistep Checkout — Front-End Lab</title>
+
+  <!-- Reuse your main fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Your main portfolio styles -->
+  <link rel="stylesheet" href="../styles.css" />
+  <!-- Project page overrides -->
+  <link rel="stylesheet" href="../frontend-lab.css" />
+</head>
+
+<body class="project-page">
+  <!-- Side nav -->
+  <aside class="sidenav" aria-label="Project sections">
+    <div class="sidenav-rail" aria-hidden="true"></div>
+    <nav class="sidenav-nav">
+      <a class="sidenav-link is-active" href="#introduction">introduction</a>
+      <a class="sidenav-link" href="#prototype">prototype</a>
+      <a class="sidenav-link sidenav-back" href="../index.html">BACK &lt;---</a>
+    </nav>
+  </aside>
+
+  <main>
+    <!-- INTRO -->
+    <section id="introduction" class="section project-hero">
+      <div class="container project-hero-inner">
+        <h1 class="project-title reveal">Multistep Checkout</h1>
+        <h2 class="project-subtitle reveal">Multistep Checkout — Responsive UI + form logic</h2>
+
+        <p class="project-lede reveal">
+          A multi-step checkout flow built to reduce friction and improve clarity. Designed in Figma and implemented in HTML/CSS/JS
+          with a focus on validation, progress feedback, responsive layout, and smooth, purposeful animations that guide users through
+          each step.
+        </p>
+      </div>
+    </section>
+
+    <!-- PROTOTYPE -->
+    <section id="prototype" class="section">
+      <div class="container">
+        <header class="project-section-head reveal">
+          <h3 class="project-section-title">prototype</h3>
+        </header>
+        <div class="project-divider" aria-hidden="true"></div>
+
+        <div class="proto-stack">
+          <!-- Row 1 -->
+          <article class="proto-row reveal">
+            <figure class="proto-media">
+              <img src="../assets/projects/multistep/01-overview.png" alt="Multistep checkout overview with stepper" loading="lazy">
+            </figure>
+
+            <div class="proto-copy">
+              <p>On this first checkout screen, we can see the three steps of the process, making the order clearly visible.</p>
+              <div class="proto-line" aria-hidden="true"></div>
+            </div>
+          </article>
+
+          <!-- Row 2 (reverse) -->
+          <article class="proto-row is-reverse reveal">
+            <figure class="proto-media">
+              <img src="../assets/projects/multistep/02-personal-open.png" alt="Personal details accordion opened" loading="lazy">
+            </figure>
+
+            <div class="proto-copy">
+              <p>
+                When you open “Personal details”, the first step appears. Each field includes a clear example of the expected input.
+              </p>
+              <div class="proto-line" aria-hidden="true"></div>
+            </div>
+          </article>
+
+          <!-- Row 3 -->
+          <article class="proto-row reveal">
+            <figure class="proto-media">
+              <img src="../assets/projects/multistep/03-errors.png" alt="Error states on required fields" loading="lazy">
+            </figure>
+
+            <div class="proto-copy">
+              <p>
+                In the image, we can see the error state that appears if we try to move forward without filling in required fields.
+              </p>
+              <div class="proto-line" aria-hidden="true"></div>
+            </div>
+          </article>
+
+          <!-- Row 4 (reverse) -->
+          <article class="proto-row is-reverse reveal">
+            <figure class="proto-media">
+              <img src="../assets/projects/multistep/04-step1-done.png" alt="Step 1 validated and marked as done" loading="lazy">
+            </figure>
+
+            <div class="proto-copy">
+              <p>Once step 1 is completed, it turns green (validated) and moves on to step 2.</p>
+              <div class="proto-line" aria-hidden="true"></div>
+            </div>
+          </article>
+
+          <!-- Row 5 -->
+          <article class="proto-row reveal">
+            <figure class="proto-media">
+              <img src="../assets/projects/multistep/05-step2-to-step3.png" alt="Step 2 completed and moving to step 3" loading="lazy">
+            </figure>
+
+            <div class="proto-copy">
+              <p>
+                Just like in the previous step, once step 2 is completed, it moves on to step 3, turning step 2 green to confirm
+                everything is correct.
+              </p>
+              <div class="proto-line" aria-hidden="true"></div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Bottom CTA -->
+        <div class="project-bottom reveal">
+          <a class="github-pill" href="https://github.com/paolamunozcaballero/multistep-checkout" target="_blank" rel="noreferrer" aria-label="View project on GitHub">
+            <span>View on GitHub</span>
+            <span class="pill-circle" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Reuse your main script (active nav + reveal) -->
+  <script src="../script.js"></script>
+</body>
+</html>

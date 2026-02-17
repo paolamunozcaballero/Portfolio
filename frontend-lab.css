@@ -1,0 +1,308 @@
+/* ===========================
+   Front-End Lab — Project pages
+   (Shared styles)
+   =========================== */
+
+body.project-page{
+  background: #fff;
+  color: #2b2b2b;
+}
+
+/* Make sure side nav shows on project pages (desktop) */
+body.project-page .sidenav{
+  display: none;
+}
+
+@media (min-width: 980px){
+  body.project-page .sidenav{
+    display: flex;
+  }
+}
+
+/* Project side nav look (like your screenshots) */
+body.project-page .sidenav{
+  left: 0;
+  top: 0;
+  transform: none;
+  height: 100vh;
+  padding: 36px 0 36px 26px;
+  align-items: flex-start;
+}
+
+
+body.project-page .sidenav-rail{
+  display: none;
+}
+
+body.project-page .sidenav-nav{
+  gap: 8px;
+}
+
+body.project-page .sidenav-link{
+  font-size: 14px;
+  letter-spacing: 0;
+  text-transform: none;
+  color: rgba(20,16,35,.55);
+  transform: none;
+}
+
+body.project-page .sidenav-link:hover{
+  color: rgba(20,16,35,.9);
+  transform: none;
+}
+
+body.project-page .sidenav-link.is-active{
+  color: rgba(20,16,35,.95);
+  font-weight: 700;
+}
+
+body.project-page .sidenav-link.sidenav-back{
+  margin-top: 18px;
+  color: rgba(20,16,35,.55);
+}
+
+/* Container spacing similar to screenshot (more airy) */
+body.project-page .section{
+  padding: 70px 0;
+}
+
+body.project-page .container{
+  width: min(1200px, calc(100% - 56px));
+}
+
+@media (min-width: 1100px){
+  body.project-page .container{
+    width: min(1200px, calc(100% - 180px));
+    margin-left: max(calc((100% - 1200px)/2), 150px);
+  }
+}
+
+/* Hero / intro */
+.project-hero{
+  padding: 80px 0 30px;
+}
+
+.project-hero-inner{
+  text-align: center;
+}
+
+.project-title{
+  font-family: "Space Grotesk", Inter, sans-serif;
+  font-size: clamp(54px, 5vw, 82px);
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  margin: 0 0 10px 0;
+  color: rgba(20,16,35,.75);
+}
+
+.project-subtitle{
+  font-family: "Space Grotesk", Inter, sans-serif;
+  font-size: clamp(24px, 2.4vw, 34px);
+  margin: 0 0 14px 0;
+  color: rgba(20,16,35,.78);
+}
+
+.project-lede{
+  max-width: 860px;
+  margin: 0 auto;
+  line-height: 1.7;
+  color: rgba(70,60,98,.88);
+}
+
+/* Prototype section */
+.project-section-head{
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px;
+  margin: 40px 0 20px;
+}
+
+.project-section-title{
+  font-family: "Space Grotesk", Inter, sans-serif;
+  font-size: 44px;
+  letter-spacing: -0.02em;
+  margin: 0;
+  color: rgba(20,16,35,.78);
+  text-transform: lowercase;
+}
+
+.project-divider{
+  height: 1px;
+  background: rgba(0,0,0,.12);
+  margin-top: 14px;
+}
+
+/* Prototype rows (alternating) */
+.proto-stack{
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 58px;
+}
+
+.proto-row{
+  display: grid;
+  grid-template-columns: 1.25fr .75fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.proto-row.is-reverse{
+  grid-template-columns: .75fr 1.25fr;
+}
+
+.proto-row.is-reverse .proto-media{
+  order: 2;
+}
+.proto-row.is-reverse .proto-copy{
+  order: 1;
+}
+
+.proto-media{
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 18px 44px rgba(16,10,30,.10);
+  background: rgba(0,0,0,.03);
+  transform: translateY(0);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.proto-media:hover{
+  transform: translateY(-3px);
+  box-shadow: 0 22px 54px rgba(16,10,30,.14);
+}
+
+.proto-media img{
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.proto-copy{
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.proto-copy p{
+  margin: 0;
+  max-width: 520px;
+  font-size: 18px;
+  line-height: 1.7;
+  color: rgba(78,56,126,.88);
+}
+
+.proto-copy .proto-line{
+  width: min(520px, 100%);
+  height: 2px;
+  background: rgba(0,0,0,.12);
+  margin-top: 18px;
+}
+
+/* Bottom GitHub pill button (like screenshot) */
+.project-bottom{
+  margin: 70px 0 20px;
+  display: grid;
+  place-items: center;
+}
+
+.github-pill{
+  width: min(360px, 100%);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px 16px 22px;
+  border-radius: 16px;
+  text-decoration: none;
+  background: #201037;
+  color: rgba(255,255,255,.92);
+  box-shadow: 0 18px 40px rgba(16,10,30,.14);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.github-pill:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 22px 50px rgba(16,10,30,.18);
+}
+
+.github-pill .pill-circle{
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.16);
+}
+
+@media (max-width: 980px){
+  .proto-row,
+  .proto-row.is-reverse{
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .proto-row.is-reverse .proto-media,
+  .proto-row.is-reverse .proto-copy{
+    order: initial;
+  }
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce){
+  .proto-media,
+  .github-pill{
+    transition: none;
+  }
+  .proto-media:hover,
+  .github-pill:hover{
+    transform: none;
+  }
+}
+
+/* ===== Fix: center side nav + remove left bar ===== */
+
+body.project-page .sidenav{
+  position: fixed;
+  left: 22px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: auto;
+  padding: 0;
+  background: transparent;
+}
+
+/* no extra background bar */
+body.project-page .sidenav::before{
+  content: none !important;
+}
+
+/* keep it visible only on desktop (like your main site) */
+body.project-page .sidenav{ display: none; }
+@media (min-width: 1100px){
+  body.project-page .sidenav{ display: flex; }
+}
+
+/* optional: if you don’t want the vertical rail line either, hide it */
+body.project-page .sidenav-rail{
+  display: none;
+}
+
+/* keep project nav typography */
+body.project-page .sidenav-link{
+  font-size: 14px;
+  letter-spacing: 0;
+  text-transform: none;
+  transform: none;
+}
+
+body.project-page .sidenav-link:hover{
+  transform: none;
+}
+
+/* Back link spacing */
+body.project-page .sidenav-link.sidenav-back{
+  margin-top: 18px;
+}

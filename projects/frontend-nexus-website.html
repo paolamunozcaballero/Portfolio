@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nexus Responsive Website — Front-End Lab</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../styles.css" />
+    <link rel="stylesheet" href="../frontend-lab.css" />
+  </head>
+
+  <body class="project-page">
+    <aside class="sidenav" aria-label="Project sections">
+      <div class="sidenav-rail" aria-hidden="true"></div>
+      <nav class="sidenav-nav">
+        <a class="sidenav-link is-active" href="#introduction">introduction</a>
+        <a class="sidenav-link" href="#prototype">prototype</a>
+        <a class="sidenav-link sidenav-back" href="../index.html"
+          >BACK &lt;---</a
+        >
+      </nav>
+    </aside>
+
+    <main>
+      <section id="introduction" class="section project-hero">
+        <div class="container project-hero-inner">
+          <h1 class="project-title reveal">NEXUS</h1>
+          <h2 class="project-subtitle reveal">
+            A multidisciplinary space that combines a bookstore, a café, and coworking services.
+          </h2>
+
+          <p class="project-lede reveal">
+            Nexus is a responsive website built with Tailwind CSS, Flexbox, CSS Grid, and media queries, it focuses on clear layouts, scalable UI patterns, and a consistent experience across devices.
+          </p>
+        </div>
+      </section>
+
+      <section id="prototype" class="section">
+        <div class="container">
+          <header class="project-section-head reveal">
+            <h3 class="project-section-title">prototype</h3>
+          </header>
+          <div class="project-divider" aria-hidden="true"></div>
+
+          <div class="proto-stack">
+            <!-- Replace these 5 blocks later -->
+            <article class="proto-row reveal">
+              <figure class="proto-media">
+                <img
+                  src="../assets/projects/multistep/07.png"
+                  alt=""
+                  loading="lazy"
+                />
+              </figure>
+              <div class="proto-copy">
+                <p>The homepage introduces Nexus and highlights the three core services—bookstore, café, and coworking—so users can quickly choose what they need.</p>
+                <div class="proto-line" aria-hidden="true"></div>
+              </div>
+            </article>
+
+            <article class="proto-row is-reverse reveal">
+              <figure class="proto-media">
+                <img
+                  src="../assets/projects/multistep/06.png"
+                  alt=""
+                  loading="lazy"
+                />
+              </figure>
+              <div class="proto-copy">
+                <p>Further down, each service is presented with a short description and a clear CTA that jumps directly to its dedicated section.</p>
+                <div class="proto-line" aria-hidden="true"></div>
+              </div>
+            </article>
+
+            <article class="proto-row reveal">
+              <figure class="proto-media">
+                <img
+                  src="../assets/projects/multistep/08.png"
+                  alt=""
+                  loading="lazy"
+                />
+              </figure>
+              <div class="proto-copy">
+                <p>A book selection page showing cover, short description, and price. Users can open a side cart drawer to review and manage their purchases at any time.</p>
+                <div class="proto-line" aria-hidden="true"></div>
+              </div>
+            </article>
+
+            <article class="proto-row is-reverse reveal">
+              <figure class="proto-media">
+                <img
+                  src="../assets/projects/multistep/09.png"
+                  alt=""
+                  loading="lazy"
+                />
+              </figure>
+              <div class="proto-copy">
+                <p>The coworking page explains how the space works, including key rules and expectations, to set clear boundaries before booking.</p>
+                <div class="proto-line" aria-hidden="true"></div>
+              </div>
+            </article>
+
+            <article class="proto-row reveal">
+              <figure class="proto-media">
+                <img
+                  src="../assets/projects/multistep/10.png"
+                  alt=""
+                  loading="lazy"
+                />
+              </figure>
+              <div class="proto-copy">
+                <p>An interactive map helps users explore available rooms and quickly understand each space’s requirements and capacity.</p>
+                <div class="proto-line" aria-hidden="true"></div>
+              </div>
+            </article>
+
+            <article class="proto-row is-reverse reveal">
+              <figure class="proto-media">
+                <img
+                  src="../assets/projects/multistep/11.png"
+                  alt=""
+                  loading="lazy"
+                />
+              </figure>
+              <div class="proto-copy">
+                <p>Selecting a room opens a booking panel where users can choose an available time slot and confirm their reservation in a few steps.</p>
+                <div class="proto-line" aria-hidden="true"></div>
+              </div>
+            </article>
+            
+            <article class="proto-row reveal">
+              <figure class="proto-media">
+                <img
+                  src="../assets/projects/multistep/12.png"
+                  alt=""
+                  loading="lazy"
+                />
+              </figure>
+              <div class="proto-copy">
+                <p>A product list with prices and quick add actions. A live order panel updates instantly as items are added, making the total and selection always visible.</p>
+                <div class="proto-line" aria-hidden="true"></div>
+              </div>
+            </article>
+          
+            <article class="proto-row is-reverse reveal">
+              <figure class="proto-media">
+                <img
+                  src="../assets/projects/multistep/13.png"
+                  alt=""
+                  loading="lazy"
+                />
+              </figure>
+              <div class="proto-copy">
+                <p>At the end of the page, an order history section lets users review previous purchases for quick reference and repeat ordering.</p>
+                <div class="proto-line" aria-hidden="true"></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="project-bottom reveal">
+            <a class="github-pill" href="https://github.com/paolamunozcaballero/Responsive-multidisciplinary-website" target="_blank" rel="noreferrer">
+              <span>View on GitHub</span>
+              <span class="pill-circle" aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="../script.js"></script>
+  </body>
+</html>

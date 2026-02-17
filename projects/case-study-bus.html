@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>School Bus Tracking — Case Study (WIP)</title>
+  <meta name="description" content="School Bus Tracking — Research and early screen sketches (work in progress)." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="./case-study.css" />
+</head>
+
+<body class="case-study">
+  <!-- Side nav (centered by default from your styles.css) -->
+  <aside class="sidenav" aria-label="Case study sections">
+    <div class="sidenav-rail" aria-hidden="true"></div>
+    <nav class="sidenav-nav">
+      <a class="sidenav-link is-active" href="#introduction">introduction</a>
+      <a class="sidenav-link" href="#work-process">work process</a>
+      <a class="sidenav-link" href="#investigation">investigation</a>
+      <a class="sidenav-link" href="#sketches">sketches</a>
+      <a class="sidenav-link sidenav-back" href="../index.html"
+          >BACK &lt;---</a
+        >
+    </nav>
+  </aside>
+
+  <main>
+    <!-- INTRO -->
+    <section id="introduction" class="section cs-hero">
+      <div class="container cs-hero-inner">
+        <h1 class="cs-title reveal">School Bus Tracking</h1>
+        <h2 class="cs-tagline reveal">The worst minute is the one when you don’t know anything.</h2>
+
+        <p class="cs-lede reveal">
+          It’s pick-up time. Messages start piling up: “Have they left yet?” “Is there traffic?” “Do you know if everyone got on?”
+          In that moment, families don’t want more information — they want one thing: <strong>certainty</strong>.
+        </p>
+
+        <div class="cs-wip reveal" role="status" aria-label="Work in progress">
+          <span class="cs-wip-dot" aria-hidden="true"></span>
+          <span><strong>Work in progress:</strong> currently documenting research + early screen concepts. Full case study coming soon.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK PROCESS (as a hub) -->
+    <section id="work-process" class="section cs-process">
+      <div class="container">
+        <header class="cs-section-head reveal">
+          <h3 class="cs-section-title">work process</h3>
+        </header>
+
+        <div class="process-grid">
+          <a class="process-card reveal" href="#investigation" aria-label="Go to Investigation">
+            <p class="process-kicker">we had a problem…</p>
+            <p class="process-title">so we investigated</p>
+
+            <img
+                class="process-img"
+                src="../assets/projects/bus/research.png"
+                alt="Research illustration"
+                loading="lazy"
+            />
+          </a>
+
+
+          <a class="process-card is-soon reveal" href="#investigation" aria-label="Go to Objectives (within Investigation)">
+            <p class="process-kicker">what we learned…</p>
+            <p class="process-title">shaped the objective</p>
+            <img
+                class="process-img"
+                src="../assets/projects/bus/goals.png"
+                alt="Research illustration"
+                loading="lazy"
+            />
+            
+          </a>
+
+          <a class="process-card reveal" href="#sketches" aria-label="Go to Sketches">
+            <p class="process-kicker">with that in mind…</p>
+            <p class="process-title">we ideated & tested</p>
+            <img
+                class="process-img"
+                src="../assets/projects/bus/ideation.png"
+                alt="Research illustration"
+                loading="lazy"
+            />
+            <span class="soon-badge" aria-hidden="true">coming soon</span>
+          </a>
+
+          <div class="process-card is-soon reveal" aria-disabled="true">
+            <p class="process-kicker">and we landed…</p>
+            <p class="process-title">a clear, safe solution</p>
+            <img
+                class="process-img"
+                src="../assets/projects/bus/solution.png"
+                alt="Research illustration"
+                loading="lazy"
+            />
+            <span class="soon-badge" aria-hidden="true">coming soon</span>
+          </div>
+        </div>
+
+        <!-- Quick facts row -->
+        <div class="cs-facts reveal" aria-label="Project facts">
+          <div class="fact">
+            <div class="fact-h">SOLO PROJECT</div>
+          </div>
+          <div class="fact">
+            <div class="fact-h">MY ROLE</div>
+            <div class="fact-b">UX designer · User research · UI design</div>
+          </div>
+          <div class="fact">
+            <div class="fact-h">TIMELINE</div>
+            <div class="fact-b">MVP scope: 2 days · Research survey: 10 parents/tutors</div>
+          </div>
+          <div class="fact">
+            <div class="fact-h">TOOLS</div>
+            <div class="fact-b">Figma · Notion · Miro · Google Forms</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INVESTIGATION -->
+    <section id="investigation" class="section cs-investigation">
+      <div class="container">
+        <header class="cs-invest-head reveal">
+          <div>
+            <h3 class="cs-section-title">INVESTIGATION</h3>
+            <p class="cs-subtitle">Listen before designing — interviews, patterns, and needs by role.</p>
+          </div>
+
+          <!-- Optional illustration placeholder (replace later if you want) -->
+          
+        </header>
+
+        <div class="cs-cards">
+          <article class="cs-card reveal">
+            <div class="cs-card-kicker">🗒️ Product goal</div>
+            <p class="cs-card-text">
+              Reduce family uncertainty and improve school–bus coordination through clear states and reliable confirmations of the
+              child’s journey from school dismissal to handoff.
+            </p>
+          </article>
+
+          <article class="cs-card reveal">
+            <div class="cs-card-kicker">⚠️ Problem</div>
+            <p class="cs-card-text">
+              During school bus drop-off, caregivers don’t know for sure if a child <strong>boarded</strong>, is <strong>on route</strong>,
+              or has been <strong>handed to the correct authorized person</strong>. This triggers anxiety, calls/messages to the school,
+              and friction with staff.
+            </p>
+          </article>
+
+          <article class="cs-card reveal">
+            <div class="cs-card-kicker">👩‍👩‍👧‍👦 Users & needs</div>
+            <ul class="cs-list">
+              <li><strong>Families:</strong> doubt-free confirmation (boarded / on route / delivered), useful notifications, permission control.</li>
+              <li><strong>Monitor/driver:</strong> ultra-fast check-in/out, exception logging, works with poor connectivity.</li>
+              <li><strong>School/transport coordinator:</strong> traceability (what/when/who), mass comms for incidents, fewer calls.</li>
+            </ul>
+          </article>
+
+          <article class="cs-card reveal">
+            <div class="cs-card-kicker">💡 MVP scope (2 days)</div>
+            <div class="cs-split">
+              <div>
+                <div class="cs-mini-h">Includes (P0)</div>
+                <ul class="cs-list">
+                  <li>Link child + route via code/invite</li>
+                  <li>Journey timeline states</li>
+                  <li>Monitor confirmations (check-in/out)</li>
+                  <li>Incident notifications (delay / change / no-show)</li>
+                  <li>Basic authorized pick-up management</li>
+                </ul>
+              </div>
+              <div>
+                <div class="cs-mini-h">Out of scope</div>
+                <ul class="cs-list">
+                  <li>Full school admin dashboard</li>
+                  <li>Real-time chat</li>
+                  <li>Payments / billing / complex multi-bus routing</li>
+                  <li>Hyper-precise minute-by-minute GPS (trust &gt; precision)</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="cs-card reveal">
+            <div class="cs-card-kicker">❓ Assumptions & risks</div>
+            <div class="cs-split">
+              <div>
+                <div class="cs-mini-h">Assumptions</div>
+                <ul class="cs-list">
+                  <li>Families prioritize <strong>certainty</strong> over extra detail</li>
+                  <li>Human confirmation (monitor) is more trustworthy than GPS alone</li>
+                  <li>Configurable critical notifications reduce anxiety</li>
+                </ul>
+              </div>
+              <div>
+                <div class="cs-mini-h">Risks</div>
+                <ul class="cs-list">
+                  <li>Children’s privacy and sensitive data</li>
+                  <li>Poor coverage / location inaccuracies</li>
+                  <li>Ambiguous state wording causes confusion</li>
+                  <li>Operational burden if the monitor flow is slow</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <article class="cs-card reveal">
+            <div class="cs-card-kicker">✅ Success metrics (proposed)</div>
+            <ul class="cs-list">
+              <li><strong>Perceived trust:</strong> post-use rating (1–7): “I feel informed and calm.”</li>
+              <li><strong>Fewer school messages:</strong> target hypothesis: -30% inquiries at dismissal time.</li>
+              <li><strong>State clarity:</strong> % users who identify the correct state on first try + success rate across 5 tasks.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="cs-block reveal">
+          <h4 class="cs-h4">Benchmark (patterns & opportunities)</h4>
+          <p class="cs-p">
+            Goal: identify patterns and improvement opportunities across school tracking and delivery apps to design a clearer, more
+            trustworthy MVP.
+          </p>
+
+          <div class="benchmark-grid">
+            <article class="bench-card">
+              <div class="bench-title">Qualla</div>
+              <ul class="cs-list">
+                <li>Strong authorization + “who picked up” proof</li>
+                <li>Verified handoff with timestamp and responsible person</li>
+                <li>Safety alerts (e.g., child not deboarded at last stop)</li>
+              </ul>
+            </article>
+
+            <article class="bench-card">
+              <div class="bench-title">AirDroid Family Tracker</div>
+              <ul class="cs-list">
+                <li>Real-time GPS + history + geofence events</li>
+                <li>Higher onboarding friction (pairing / multiple apps)</li>
+                <li>Trust via event history more than “live map” alone</li>
+              </ul>
+            </article>
+
+            <article class="bench-card">
+              <div class="bench-title">NeoTrack</div>
+              <ul class="cs-list">
+                <li>Clear trip states + ETA + alerts (boarding/deboarding)</li>
+                <li>Fleet-grade features can feel “dense” on mobile</li>
+                <li>Highlights privacy trade-offs (surveillance features)</li>
+              </ul>
+            </article>
+
+            <article class="bench-card">
+              <div class="bench-title">Glovo (delivery pattern)</div>
+              <ul class="cs-list">
+                <li>Very clear status progression + expectation management</li>
+                <li>Incidents shown as guided banners (“what’s happening now”)</li>
+                <li>Real-time tracking only when it truly applies</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+
+        <div class="cs-block reveal">
+          <h4 class="cs-h4">Key findings</h4>
+          <ol class="cs-ol">
+            <li>Most calming states are <strong>verifiable milestones</strong>, not just a map.</li>
+            <li>Human confirmation (monitor) increases trust in school contexts.</li>
+            <li>The critical moment is <strong>handoff to the correct person</strong>.</li>
+            <li>Preventive alerts are a real safety differentiator.</li>
+            <li>More “serious” onboarding (roles/codes) often means more friction.</li>
+            <li>History + traceability build trust more than perfect precision.</li>
+            <li>Expectation management avoids frustration with tracking.</li>
+            <li>Incidents are not one screen — they are a guided flow.</li>
+          </ol>
+
+          <h4 class="cs-h4">Opportunities</h4>
+          <ul class="cs-list">
+            <li><strong>O1:</strong> Doubt-proof timeline: “Confirmed: boarded (time + who)” → ETA → “Arriving” → “Confirmed: delivered (to whom + time)”.</li>
+            <li><strong>O2:</strong> Incident mode (banner + steps + contact): what happened → impact → what to do now → auto log.</li>
+            <li><strong>O3:</strong> Trust center: permissions + traceability + transparent event history.</li>
+          </ul>
+        </div>
+
+        <div class="cs-block reveal">
+          <h4 class="cs-h4">Research</h4>
+          <p class="cs-p">
+            A short survey was run with <strong>10 parents/tutors</strong> (Google Forms) to understand what creates uncertainty during
+            the bus journey and which signals/notifications reduce anxiety.
+          </p>
+
+          <div class="cs-split">
+            <div>
+              <div class="cs-mini-h">Questions</div>
+              <ol class="cs-ol">
+                <li>Are you a parent/tutor/guardian?</li>
+                <li>Do you use (or would you use) the school bus service?</li>
+                <li>What worries you most: boarding, route, handoff, incidents?</li>
+                <li>What brings more calm: monitor confirmation, ETA, map, history, handoff notification?</li>
+                <li>Which notifications are essential?</li>
+                <li>What incidents have you experienced or imagine?</li>
+              </ol>
+            </div>
+
+            <div>
+              <div class="cs-mini-h">Quotes → insights</div>
+              <ul class="cs-list">
+                <li><strong>“I want to know who they hand them to and at what time.”</strong> → Delivered must include person + time + verification.</li>
+                <li><strong>“Fewer notifications, but very clear.”</strong> → Critical events only + no ambiguous wording.</li>
+                <li><strong>“If they don’t board, I need to know immediately.”</strong> → Instant “No-show” alert + next action guidance.</li>
+                <li><strong>“An event history makes me feel calm.”</strong> → Accessible log for families and coordination.</li>
+                <li><strong>“ETA helps me organize my day.”</strong> → Show ETA + explain changes.</li>
+                <li><strong>“I don’t need the map all the time—only when there’s a delay.”</strong> → Map is contextual, not the primary signal.</li>
+              </ul>
+            </div>
+          </div>
+
+          <h4 class="cs-h4">Needs</h4>
+          <ul class="cs-list">
+            <li><strong>Need 1:</strong> Verified boarding confirmation (custody begins).</li>
+            <li><strong>Need 2:</strong> Verified delivery confirmation (to whom + time).</li>
+            <li><strong>Need 3:</strong> ETA + change/delay explanations.</li>
+            <li><strong>Need 4:</strong> Configurable, critical-only notifications.</li>
+            <li><strong>Need 5:</strong> Ultra-fast monitor flow (no operational slowdown).</li>
+            <li><strong>Need 6:</strong> Traceability for school coordination (solve incidents without calls).</li>
+          </ul>
+
+          <p class="cs-p cs-conclusion">
+            <strong>Conclusion:</strong> The solution should prioritize verified events (boarding/delivery), guided incidents, and
+            traceability — with ETA/map as support.
+          </p>
+        </div>
+
+        <div class="cs-block reveal">
+          <h4 class="cs-h4">Problem definition</h4>
+
+          <div class="cs-callout">
+            <div class="cs-mini-h">Problem statement</div>
+            <p class="cs-p">
+              Families using a school’s bus service need a clear, reliable way to know whether their child has boarded, is on route,
+              and has been handed to the correct authorized person — because unclear confirmations at critical moments (boarding,
+              incidents, delivery) create anxiety, school calls, and reduced trust in the service.
+            </p>
+          </div>
+          <br>
+
+          <div class="cs-split">
+            <div class="cs-callout">
+              <div class="cs-mini-h">How might we…</div>
+              <ul class="cs-list">
+                <li>Provide immediate certainty that a child boarded without relying only on GPS?</li>
+                <li>Communicate delivery in an unquestionable way (to whom + time + verification)?</li>
+                <li>Design critical-only notifications that reduce anxiety without overload?</li>
+                <li>Turn incidents into a guided flow: what happened → what to do → who to contact?</li>
+                <li>Offer traceability and transparency so doubts are resolved without calls?</li>
+              </ul>
+            </div>
+
+            <div class="cs-callout">
+              <div class="cs-mini-h">Trust principles</div>
+              <ul class="cs-list">
+                <li><strong>Verifiable human confirmation:</strong> boarding/delivery include time + responsible staff.</li>
+                <li><strong>Clear, consistent states:</strong> “At school” → “Confirmed: boarded” → “On route (ETA)” → “Arriving” → “Confirmed: delivered”.</li>
+                <li><strong>Traceability + transparency:</strong> event history + permissions (who can see / who can pick up).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKETCHES -->
+    <section id="sketches" class="section cs-sketches">
+      <div class="container">
+        <header class="cs-section-head reveal">
+          <h3 class="cs-section-title">SKETCHES</h3>
+          <p class="cs-subtitle">Early screen ideas and possible flows.</p>
+        </header>
+        
+        <div class="sketches-stack">
+            <figure class="sketch-big reveal">
+                <figcaption class="sketch-name">Family Flow </figcaption>
+                <img src="../assets/projects/bus/sketch-01.png" alt="Sketch — Timeline states" loading="lazy">
+            </figure>
+
+            <figure class="sketch-big reveal">
+                <figcaption class="sketch-name">Monitor/Driver Flow</figcaption>
+                <img src="../assets/projects/bus/sketch-02.png" alt="Sketch — Incident mode" loading="lazy">
+            </figure>
+
+            <figure class="sketch-big reveal">
+                <figcaption class="sketch-name">School Coordinator Flow</figcaption>
+                <img src="../assets/projects/bus/sketch-03.png" alt="Sketch — Permissions & pick-up" loading="lazy">
+            </figure>
+        </div>
+
+
+        </div>
+
+        <div class="cs-end reveal">
+          <div class="cs-wip">
+            <span class="cs-wip-dot" aria-hidden="true"></span>
+            <span><strong>Work in progress:</strong> next steps are wireframes → prototype → usability testing.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../script.js"></script>
+</body>
+</html>

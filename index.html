@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Paola — UX/UI Designer · Front-End Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Paola — UX/UI Designer & Front-End Developer. Case studies, front-end lab, about, and photography."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Over+the+Rainbow&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- Side nav -->
+    <aside class="sidenav" aria-label="Sections">
+      <div class="sidenav-rail" aria-hidden="true"></div>
+      <nav class="sidenav-nav">
+        <a class="sidenav-link is-active" href="#intro" data-nav="intro"
+          >INTRO</a
+        >
+        <a class="sidenav-link" href="#case-studies" data-nav="case-studies"
+          >CASE STUDIES</a
+        >
+        <a class="sidenav-link" href="#frontend-lab" data-nav="frontend-lab"
+          >FRONTEND LAB</a
+        >
+        <a class="sidenav-link" href="#about" data-nav="about">ABOUT ME</a>
+        <a class="sidenav-link" href="#lens" data-nav="lens">THROUGH MY LENS</a>
+      </nav>
+    </aside>
+
+    <main>
+      <!-- HERO / INTRO -->
+      <section id="intro" class="section hero">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="hero-kicker">HI, I’M PAOLA</p>
+
+            <h1 class="hero-title">
+              <span class="hero-line">UX UI Designer</span>
+              <span class="hero-dot" aria-hidden="true"></span>
+              <span class="hero-line">Front-End Developer</span>
+            </h1>
+
+            <div class="hero-status" role="status" aria-label="Availability">
+              <span class="hero-status-pill" aria-hidden="true"></span>
+              <span class="hero-status-text"
+                >LOOKING FOR NEW OPPORTUNITIES</span
+              >
+            </div>
+
+            <p class="hero-location">
+              Currently based in <span class="strike">Granada</span>
+              <strong>Barcelona, Spain</strong>
+            </p>
+
+            <div class="hero-cta">
+              <a
+                class="btn btn-primary"
+                href="#contact"
+                aria-label="Contact me"
+              >
+                CONTACT ME
+                <span class="btn-icon" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <a
+            class="hero-scroll"
+            href="#case-studies"
+            aria-label="Scroll to Case Studies"
+          >
+            <span class="hero-scroll-icon" aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Small intro sentence -->
+      <section class="section blurb">
+        <div class="container reveal">
+          <p class="blurb-text">
+            I love <strong>understanding the problem</strong>, turning it into a
+            clear experience, and taking it all the way to code with the same
+            <strong>attention to detail</strong>. I blend creativity and logic:
+            I design beautiful, functional interfaces— and build them so they
+            feel as good as they look.
+          </p>
+        </div>
+      </section>
+
+      <!-- CASE STUDIES -->
+      <section id="case-studies" class="section light">
+        <div class="container">
+          <header class="section-head reveal">
+            <h2 class="h2">Case Studies</h2>
+          </header>
+
+          <article class="wide-card reveal">
+            <div class="wide-card-inner">
+              <div class="wide-card-media" aria-hidden="true">
+                <img
+                    class="wide-card-img"
+                    src="assets/projects/bus/sketch-01.png"
+                    alt=""
+                    loading="lazy"
+                  />
+                <div
+                  class="media-ph"
+                  title="Project thumbnail placeholder"
+                ></div>
+              </div>
+
+              <div class="wide-card-body">
+                <h3 class="h3">
+                  School Bus Tracking — Reducing uncertainty for families
+                </h3>
+                <p class="muted">
+                  A product concept that improves coordination between school,
+                  bus, and families through clear states, confirmations, and
+                  predictable flows.
+                </p>
+
+                <div class="wide-card-actions">
+                  <a
+                    class="input-like"
+                    href="projects/case-study-bus.html"
+                    aria-label="Open Case Study"
+                  >
+                    <span class="input-like-text">View case study</span>
+                    <span class="input-like-icon" aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- FRONTEND LAB -->
+      <section id="frontend-lab" class="section light">
+        <div class="container">
+          <header class="section-head section-head-center reveal">
+            <h2 class="h2">Front-End Lab</h2>
+          </header>
+
+          <div class="stack">
+            <article class="wide-card reveal">
+              <div class="wide-card-inner">
+                <div class="wide-card-media" aria-hidden="true">
+                  <img
+                    class="wide-card-img"
+                    src="assets/projects/multistep/01-overview.png"
+                    alt=""
+                    loading="lazy"
+                  />
+                </div>
+
+                <div class="wide-card-body">
+                  <h3 class="h3">Multistep Checkout</h3>
+                  <p class="muted">
+                    Multi-step checkout built with CSS Grid, micro-animations,
+                    and step-by-step validation to create a smooth, UX-first
+                    payment flow.
+                  </p>
+
+                  <div class="wide-card-actions">
+                    <a
+                      class="btn btn-soft"
+                      href="projects/frontend-multistep-checkout.html"
+                      >View Project <span aria-hidden="true">→</span></a
+                    >
+                    <a
+                      class="btn btn-ghost"
+                      href="https://github.com/paolamunozcaballero/multistep-checkout"
+                      target="_blank"
+                      rel="noreferrer"
+                      >View on GitHub <span aria-hidden="true">↗</span></a
+                    >
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="wide-card reveal">
+              <div class="wide-card-inner">
+                <div class="wide-card-media" aria-hidden="true">
+                  <img
+                    class="wide-card-img"
+                    src="assets/projects/multistep/07.png"
+                    alt=""
+                    loading="lazy"
+                  />
+                </div>
+
+                <div class="wide-card-body">
+                  <h3 class="h3">Nexus Responsive Website</h3>
+                  <p class="muted">
+                    A responsive website for a multi-purpose space (coworking ·
+                    bookstore · café) built with HTML, CSS, JavaScript and
+                    Tailwind—focused on clean layouts, readability, and scalable
+                    UI.
+                  </p>
+
+                  <div class="wide-card-actions">
+                    <a
+                      class="btn btn-soft"
+                      href="projects/frontend-nexus-website.html"
+                      >View Project <span aria-hidden="true">→</span></a
+                    >
+                    <a
+                      class="btn btn-ghost"
+                      href="https://github.com/paolamunozcaballero/Responsive-multidisciplinary-website"
+                      target="_blank"
+                      rel="noreferrer"
+                      >View on GitHub <span aria-hidden="true">↗</span></a
+                    >
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="section light">
+        <div class="container">
+          <header class="section-head reveal">
+            <h2 class="h2">About me</h2>
+            <p class="section-subtitle">A SHORT SUMMARY OF WHO I AM.</p>
+            <div class="rule" aria-hidden="true"></div>
+          </header>
+
+          <div class="about-grid reveal">
+            <div class="about-col">
+              <p>
+                For me, clarity isn’t just aesthetic — it’s peace of mind.
+                That’s why I design with transparency, predictable states, and
+                signals that make you feel, “Okay, I’ve got this.”
+              </p>
+              <p>
+                I don’t stop at visuals. I like getting into the real world:
+                observing, asking questions, organizing what I hear, and turning
+                it into concrete decisions. If a flow breaks, if a user gets
+                lost, or if something isn’t clear, I treat it as a cue to
+                simplify and improve.
+              </p>
+            </div>
+
+            <div class="about-col">
+              <p>
+                I design so everything is easy to understand at first glance:
+                clear messages, predictable steps, and signals that give you
+                confidence without needing to ask for help.
+              </p>
+              <p>
+                I also think of the product as something real, with goals and
+                constraints. I enjoy prioritizing, choosing what truly adds
+                value, and building solutions that work day to day—not just in a
+                mockup.
+              </p>
+            </div>
+          </div>
+
+          <div class="exp reveal">
+            <h3 class="exp-title">EXPERIENCE &amp; TOOLS</h3>
+
+            <div class="exp-row">
+              <div class="exp-left">
+                <div class="exp-h">UX/UI &amp; Front-End</div>
+                <div class="exp-sub">Master’s</div>
+                <p class="exp-small">
+                  End-to-end projects: problem → process → solution, with
+                  prototyping and iteration.
+                </p>
+              </div>
+
+              <div class="exp-mid">
+                <p>
+                  I design digital products for web and mobile—research, user
+                  flows, wireframes, and UI. Then I bring them to life with
+                  HTML/CSS/JS/Tailwind/React, turning prototypes into real
+                  interfaces and truly understanding how they’re implemented.
+                </p>
+              </div>
+
+              <div class="exp-right" aria-label="Tools">
+                <span class="tool">JS</span>
+                <span class="tool">HTML</span>
+                <span class="tool">CSS</span>
+                <span class="tool">REACT</span>
+                <span class="tool">FIGMA</span>
+                <span class="tool">VS</span>
+                <span class="tool">GIT</span>
+              </div>
+            </div>
+
+            <div class="exp-row">
+              <div class="exp-left">
+                <div class="exp-h">Product design</div>
+                <div class="exp-sub">Product foundation</div>
+                <p class="exp-small">
+                  Research, prototype, iterate, and defend decisions with clear
+                  rationale and feedback.
+                </p>
+              </div>
+
+              <div class="exp-mid">
+                <p>
+                  Thinking in systems: pieces that fit together and decisions
+                  made with intention. Real-company projects where solutions
+                  don’t stay as ideas—they’re validated, iterated, and have to
+                  work in the real world.
+                </p>
+              </div>
+
+              <div class="exp-right">
+                <span class="tool">PS</span>
+                <span class="tool">AI</span>
+                <span class="tool">ID</span>
+                <span class="tool">NOTION</span>
+              </div>
+            </div>
+
+            <div class="exp-row">
+              <div class="exp-left">
+                <div class="exp-h">Field empathy</div>
+                <div class="exp-sub">Human Resources</div>
+                <p class="exp-small">
+                  Listen, translate needs, and prioritize what truly makes an
+                  impact.
+                </p>
+              </div>
+
+              <div class="exp-mid">
+                <p>
+                  Spot friction in real processes (when someone gets stuck,
+                  repeats steps, or feels frustrated) and turn it into simple
+                  solutions: microcopy, clear states, and alternative paths when
+                  something goes wrong.
+                </p>
+              </div>
+
+              <div class="exp-right">
+                <span class="tool">EXCEL</span>
+              </div>
+            </div>
+
+            <p class="handwritten">
+              I design so people feel supported—not lost.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- THROUGH MY LENS -->
+      <section id="lens" class="section light">
+        <div class="container">
+          <header class="section-head reveal">
+            <h2 class="h2">Through my lens</h2>
+            <div class="rule" aria-hidden="true"></div>
+          </header>
+
+          <div class="lens-copy reveal">
+            <p>
+              <em>
+                Through My Lens is my favorite pause: a space where I step out
+                of “screen mode” and slow down to really look. Here I’ve
+                collected a few photos I’ve taken just for the joy of it—simple
+                moments, easy-to-miss details, light, textures, and scenes that
+                stop me for a second.
+              </em>
+            </p>
+            <p>
+              <em>
+                It’s not just a hobby: photography trains my eye. It reminds me
+                that a good story lives in the small things… and that noticing
+                well is the first step to designing better.
+              </em>
+            </p>
+          </div>
+
+          <!-- Photo grid template (3 per row on desktop). Add/remove figures as you need. -->
+          <div class="photo-grid reveal" aria-label="Photo gallery">
+            <!-- Replace src with your photos: assets/photos/your-photo.jpg -->
+            <figure class="photo">
+              <img
+                src="assets/FOTOS/escultura1.webp"
+                alt=""
+                loading="lazy"
+                onerror="this.closest('figure').classList.add('is-empty')"
+              />
+            </figure>
+            <figure class="photo">
+              <img
+                src="assets/FOTOS/escultura2.webp"
+                alt=""
+                loading="lazy"
+                onerror="this.closest('figure').classList.add('is-empty')"
+              />
+            </figure>
+            <figure class="photo">
+              <img
+                src="assets/FOTOS/escultura3.webp"
+                alt=""
+                loading="lazy"
+                onerror="this.closest('figure').classList.add('is-empty')"
+              />
+            </figure>
+
+            <figure class="photo">
+              <img
+                src="assets/FOTOS/concierto1.webp"
+                alt=""
+                loading="lazy"
+                onerror="this.closest('figure').classList.add('is-empty')"
+              />
+            </figure>
+            <figure class="photo">
+              <img
+                src="assets/FOTOS/concierto4.webp"
+                alt=""
+                loading="lazy"
+                onerror="this.closest('figure').classList.add('is-empty')"
+              />
+            </figure>
+            <figure class="photo">
+              <img
+                src="assets/FOTOS/concierto3.webp"
+                alt=""
+                loading="lazy"
+                onerror="this.closest('figure').classList.add('is-empty')"
+              />
+            </figure>
+            <figure class="photo">
+              <img
+                src="assets/FOTOS/graf1.webp"
+                alt=""
+                loading="lazy"
+                onerror="this.closest('figure').classList.add('is-empty')"
+              />
+            </figure>
+            <figure class="photo">
+              <img
+                src="assets/FOTOS/graf2.webp"
+                alt=""
+                loading="lazy"
+                onerror="this.closest('figure').classList.add('is-empty')"
+              />
+            </figure>
+            <figure class="photo">
+              <img
+                src="assets/FOTOS/graf3.webp"
+                alt=""
+                loading="lazy"
+                onerror="this.closest('figure').classList.add('is-empty')"
+              />
+            </figure>
+            <figure class="photo">
+              <img
+                src="assets/FOTOS/castillo.webp"
+                alt=""
+                loading="lazy"
+                onerror="this.closest('figure').classList.add('is-empty')"
+              />
+            </figure>
+            <figure class="photo">
+              <img
+                src="assets/FOTOS/castillo2.webp"
+                alt=""
+                loading="lazy"
+                onerror="this.closest('figure').classList.add('is-empty')"
+              />
+            </figure>
+            <figure class="photo">
+              <img
+                src="assets/FOTOS/castillo3.webp"
+                alt=""
+                loading="lazy"
+                onerror="this.closest('figure').classList.add('is-empty')"
+              />
+            </figure>
+            <figure class="photo">
+              <img
+                src="assets/FOTOS/agua.webp"
+                alt=""
+                loading="lazy"
+                onerror="this.closest('figure').classList.add('is-empty')"
+              />
+            </figure>
+            <figure class="photo">
+              <img
+                src="assets/FOTOS/medusa1.webp"
+                alt=""
+                loading="lazy"
+                onerror="this.closest('figure').classList.add('is-empty')"
+              />
+            </figure>
+            <figure class="photo">
+              <img
+                src="assets/FOTOS/medusa2.webp"
+                alt=""
+                loading="lazy"
+                onerror="this.closest('figure').classList.add('is-empty')"
+              />
+            </figure>
+            <figure class="photo">
+              <img
+                src="assets/FOTOS/opo1.webp"
+                alt=""
+                loading="lazy"
+                onerror="this.closest('figure').classList.add('is-empty')"
+              />
+            </figure>
+            <figure class="photo">
+              <img
+                src="assets/FOTOS/opo2.webp"
+                alt=""
+                loading="lazy"
+                onerror="this.closest('figure').classList.add('is-empty')"
+              />
+            </figure>
+            <figure class="photo">
+              <img
+                src="assets/FOTOS/opo3.webp"
+                alt=""
+                loading="lazy"
+                onerror="this.closest('figure').classList.add('is-empty')"
+              />
+            </figure>
+            <figure class="photo">
+              <img
+                src="assets/FOTOS/mon1.webp"
+                alt=""
+                loading="lazy"
+                onerror="this.closest('figure').classList.add('is-empty')"
+              />
+            </figure>
+            <figure class="photo">
+              <img
+                src="assets/FOTOS/mon2.webp"
+                alt=""
+                loading="lazy"
+                onerror="this.closest('figure').classList.add('is-empty')"
+              />
+            </figure>
+            <figure class="photo">
+              <img
+                src="assets/FOTOS/mon3.webp"
+                alt=""
+                loading="lazy"
+                onerror="this.closest('figure').classList.add('is-empty')"
+              />
+            </figure>
+          </div>
+
+          <footer id="contact" class="footer reveal">
+            <div class="footer-inner">
+              <div>
+                <div class="footer-title">Let’s talk</div>
+                <p>
+                  If you’d like to collaborate or talk about opportunities, feel
+                  free to reach out.
+                </p>
+              </div>
+              <div class="footer-actions">
+                <a
+                  class="btn btn-primary"
+                  href="mailto:munozcaballeropaola@gmail.com"
+                  >Email me <span aria-hidden="true">↗</span></a
+                >
+                <a
+                  class="btn btn-soft"
+                  href="www.linkedin.com/in/paolamunozcaballero"
+                  target="_blank"
+                  rel="noreferrer"
+                  >LinkedIn <span aria-hidden="true">↗</span></a
+                >
+                <a
+                  class="btn btn-ghost"
+                  href="assets/CV_PaolaMunoz.pdf"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Download CV <span aria-hidden="true">↗</span></a
+                >
+              </div>
+            </div>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
